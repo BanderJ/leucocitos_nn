@@ -1,6 +1,7 @@
 Ejecutar los siguientes comandos en la terminal:
 
 py -3 -m venv .venv 
+
 #si no funciona usar python en lugar de py
 .venv\Scripts\activate
 python -m pip install --upgrade pip setuptools wheel
