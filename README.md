@@ -1,4 +1,4 @@
-Ejecutar los siguiente:
+Ejecutar los siguientes comandos en la terminal:
 
 py -3 -m venv .venv  
 .venv\Scripts\activate
